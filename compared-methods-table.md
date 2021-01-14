@@ -5,3 +5,5 @@ The functions for which we perform the comparison are for given different scenar
 * shortest_path
 * connected_component
 * connected_components
+
+https://user-images.githubusercontent.com/74258456/104645760-2b93a680-56b8-11eb-82e0-6202965b44dc.jpg
