@@ -5,7 +5,7 @@ in this wiki we will compare our project to Python's Networkx module code and pr
 *      Connected Components
 *      Connected Components for a specific vertex
 
-![](https://ibb.co/dPSqRJt)
+
 
 
 
