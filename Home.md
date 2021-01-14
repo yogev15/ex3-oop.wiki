@@ -5,6 +5,6 @@ in this wiki we will explain about the classes and methods we implemented in our
 *      Connected Components for a specific vertex
 
 
-in the next pages 
+
 
 
